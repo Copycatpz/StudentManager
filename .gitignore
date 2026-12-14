@@ -1,0 +1,13 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Local student data
+*.txt
+
+# IDE configuration
+.vscode/
+
+# Build directory
+build/
